@@ -27,12 +27,14 @@ not measure viewership, watch time, popularity, or revenue.
 
 ## 🛠️ Tools & Technologies
 
--   **Power BI Desktop** -- dashboard design, visuals, slicers,
-    navigation, and report theme.
--   **Power Query** -- data loading and preparation.
--   **DAX** -- KPI calculations, totals, shares, and averages.
--   **Bing Maps visual** -- geographic view of country distribution.
--   **CSV** -- source dataset format.
+- **Python** -- data cleaning, analysis, and EDA.
+- **Pandas & NumPy** -- data manipulation and processing.
+- **SQL (MySQL)** -- database management and data analysis.
+- **Power BI Desktop** -- dashboard design and visualization.
+- **Power Query** -- data loading and preparation.
+- **DAX** -- KPI calculations and measures.
+- **Matplotlib & Seaborn** -- data visualization.
+- **CSV** -- source dataset format.
 
 ## 📊 Dashboard Highlights
 
@@ -73,17 +75,15 @@ The project report describes these preparation steps:
 -   Convert movie duration into a numeric value in minutes.
 -   Count each title once for the total-title and content-type KPIs.
 
-## 🧭 Dashboard Pages
+## 📊 Dashboard Features
 
-The report describes six dashboard navigation pages:
-
--   **Overview** -- KPI cards, leading genres and countries, ratings,
-    map, release trend, content split, and highlights.
--   **Genres** -- genre-level analysis.
--   **Countries** -- country-level analysis and map.
--   **Trends** -- release-year trends.
--   **Ratings** -- audience-rating analysis.
--   **Distribution** -- movie vs. TV show distribution.
+- Interactive KPI cards showing key metrics.
+- Movie vs. TV Show distribution.
+- Top genres analysis.
+- Country-wise content distribution.
+- Audience rating analysis.
+- Release-year trend analysis.
+- Interactive filters and visualizations.
 
 ## 💡 Recommendations
 
@@ -149,8 +149,9 @@ Netflix-Data-Analytics/
 
 ## 👨‍💻 Author
 
-**Shubham Nagalkar**\
-Domain: Media & Entertainment Analytics
+**Tejaswini Deshmukh**
+
+Domain: Data Analytics | Media & Entertainment
 
 ------------------------------------------------------------------------
 
